@@ -1,0 +1,17 @@
+# Virtual environment
+venv/
+.venv/
+ENV/
+env/
+
+# Python compiled files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Large Datasets (keep source code clean, let users download data separately)
+*.csv
+
+# OS generated files
+.DS_Store
+Thumbs.db
